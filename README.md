@@ -13,5 +13,3 @@ npm run dev     # local test mode: accounts live in this browser
 npm test
 npm run build
 ```
-
-Art is emoji placeholders for now. Real sign-in and the server-side roll (Supabase) come next.
